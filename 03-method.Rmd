@@ -1,0 +1,40 @@
+# Punto 3
+
+Considere el conjunto de datos us_state_population.tsv ubicado en la carpeta de datos de Python de github. Repita el procedimiento planteado en cada ítem de esta sección para obtener el nuevo dataframe con las nuevas columnas Year y Population. Realice unión y separación utilizando las columnas State y Code.
+
+```{r}
+library(readr)
+df3 <- read_delim("C:/Users/ASUS/Downloads/us_state_population.tsv", 
+    delim = "\t", escape_double = FALSE, 
+    trim_ws = TRUE)
+```
+
+```{r}
+spec(df3)        
+head(df3)
+```
+```{r}
+df3uni = unite(df3, "State_Code", State, Code)
+knitr::kable(df3uni)
+```
+
+```{r}
+df3sep <- separate(
+  df3uni,
+  State_Code,
+  into = c("State", "Code"),
+  sep = "_"
+)
+knitr::kable(df3sep)
+```
+
+```{r}
+df3gather <- df3 %>%
+  gather(
+    key = "Year",
+    value = "Population",
+    `2010`:`2018`
+  )
+
+knitr::kable(df3gather)
+```

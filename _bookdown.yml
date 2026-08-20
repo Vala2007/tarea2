@@ -1,0 +1,6 @@
+language:
+  ui:
+    chapter_name: ""
+delete_merged_file: true
+book_filename: "tarea2"
+output_dir: "docs"

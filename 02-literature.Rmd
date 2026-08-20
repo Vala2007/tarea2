@@ -1,0 +1,73 @@
+# Punto 2
+
+Trabajaremos con el conjunto de datos de 120 años de historia olímpica adquirido por Randi Griffin en Randi-Griffin y puesto a disposición en athlete_events.
+Su tarea consiste en identificar los cinco deportes más importantes según el mayor número de medallas otorgadas en el año 2016, y luego realizar el siguiente análisis:
+
+1. Genere una tabla que indique el número de medallas concedidas en cada uno de los cinco principales deportes en 2016.
+2. Elabore una tabla que muestre la distribución de la edad de los ganadores de medallas en los cinco principales deportes en 2016.
+3. Identifique qué equipos nacionales ganaron el mayor número de medallas en los cinco principales deportes en 2016.
+4. Presente un resumen de la tendencia del peso de los atletas masculinos y femeninos ganadores en los cinco principales deportes en 2016.
+
+```{r}
+df2 <- read_csv("C:/Users/ASUS/Downloads/athlete_events.csv")
+```
+```{r}
+spec(df2)        
+head(df2)
+```
+
+```{r}
+medallas2016 <- df2 %>%
+  filter(Year == 2016, Season == "Summer", !is.na(Medal))
+
+# 5 deportes principales
+medallas_por_deporte <- medallas2016 %>%
+  group_by(Sport) %>%
+  summarise(Total_Medallas = n()) %>%
+  arrange(desc(Total_Medallas))
+
+top_5_deportes <- medallas_por_deporte %>%
+  head(5)
+
+knitr::kable(top_5_deportes, caption = "Tabla 1: Top 5 deportes y sus medallas")
+
+deportes_top5 <- top_5_deportes$Sport
+
+datos_top5 <- medallas2016 %>%
+  filter(Sport %in% deportes_top5)
+
+# Distribución de la edad
+distribucion_edad <- datos_top5 %>%
+  group_by(Sport) %>%
+  summarise(
+    Media = mean(Age, na.rm = TRUE),
+    Desviación = sd(Age, na.rm = TRUE),
+    Mínimo = min(Age, na.rm = TRUE),
+    Mediana = median(Age, na.rm = TRUE),
+    Máximo = max(Age, na.rm = TRUE)
+  )
+
+knitr::kable(distribucion_edad, caption = "Tabla 2: Distribución de la edad por deporte")
+
+# Equipos con más medallas
+equipos_top <- datos_top5 %>%
+  group_by(Team) %>%
+  summarise(Total_Medallas = n()) %>%
+  arrange(desc(Total_Medallas)) %>%
+  head(10)
+
+knitr::kable(equipos_top, caption = "Tabla 3: Equipos con más medallas en los top 5 deportes")
+
+# Peso por sexo
+tendencia_peso <- datos_top5 %>%
+  group_by(Sport, Sex) %>%
+  summarise(
+    Media = mean(Weight, na.rm = TRUE),
+    Desviación = sd(Weight, na.rm = TRUE),
+    Mínimo = min(Weight, na.rm = TRUE),
+    Máximo = max(Weight, na.rm = TRUE),
+    Conteo = n()
+  )
+
+knitr::kable(tendencia_peso, caption = "Tabla 4: Resumen de peso por deporte y sexo")
+```

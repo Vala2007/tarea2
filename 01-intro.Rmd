@@ -1,0 +1,83 @@
+# Punto 1
+
+A partir del dataset df, el cual trata de los incendios forestales, realice las siguientes tareas:
+
+1. Filtrar los registros para incluir únicamente los incendios ocurridos en el estado de Idaho.
+2. Seleccionar únicamente las columnas YEAR_, CAUSE y TOTALACRES.
+3. Renombrar estas columnas con nombres más claros y descriptivos.
+4. Agrupar la información por CAUSE y YEAR_.
+5. Resumir el total de acres quemados para cada combinación de causa y año.
+6. Elaborar una visualización que muestre los resultados de manera clara.
+
+```{r warning=FALSE} 
+df <- read_csv("StudyArea.csv")
+```
+
+```{r message=FALSE, warning=FALSE}
+df <- df %>%
+  mutate(across(where(is.character), as.factor),
+         across(c(STARTDATED, CONTRDATED, OUTDATED), ~ mdy_hm(as.character(.))))
+
+df1 <- df %>%
+  filter(STATE == "Idaho") %>%
+  select(YEAR_, CAUSE, TOTALACRES) %>%
+  rename("AÑO DEL INCENDIO" = YEAR_, "CAUSA DEL INCENDIO" = CAUSE, "ÁREA TOTAL QUEMADA EN ACRES" = TOTALACRES) %>%
+  group_by(`CAUSA DEL INCENDIO`, `AÑO DEL INCENDIO`) %>%
+  summarise(
+    TOTAL_QUEMADO = sum(`ÁREA TOTAL QUEMADA EN ACRES`, na.rm = TRUE),      # Suma por grupo
+    PROMEDIO = mean(`ÁREA TOTAL QUEMADA EN ACRES`, na.rm = TRUE),          # Promedio por grupo
+    DESVIACION = sd(`ÁREA TOTAL QUEMADA EN ACRES`, na.rm = TRUE),           # Desviación por grupo
+    NUMERO_INCENDIOS = n(),                                                # Conteo por grupo
+    MAXIMO = max(`ÁREA TOTAL QUEMADA EN ACRES`, na.rm = TRUE)              # Máximo por grupo
+  )
+
+grafico_facetas <- ggplot(df1, aes(x = as.numeric(`AÑO DEL INCENDIO`), y = TOTAL_QUEMADO, fill = `CAUSA DEL INCENDIO`)) +
+  geom_bar(stat = "identity", width = 0.8) +
+  facet_wrap(~`CAUSA DEL INCENDIO`, scales = "free_y") +
+  labs(
+    title = "Área Total Quemada por Causa y Año en Idaho",
+    subtitle = "Escalas independientes para cada causa",
+    x = "Año del Incendio",
+    y = "Área Total Quemada (acres)"
+  ) +
+  theme_minimal() +
+  theme(
+    plot.title = element_text(hjust = 0.5, size = 16, face = "bold"),
+    plot.subtitle = element_text(hjust = 0.5, size = 12),
+    legend.position = "none",
+    axis.text.x = element_text(angle = 45, hjust = 1),
+    strip.text = element_text(size = 12, face = "bold")
+  ) +
+  scale_fill_brewer(palette = "Set1") +
+  scale_x_continuous(breaks = seq(min(df1$`AÑO DEL INCENDIO`), 
+                                  max(df1$`AÑO DEL INCENDIO`), 
+                                  by = 3)) +
+  scale_y_continuous(labels = scales::comma)
+
+# Gráfico superpuesto con eje X continuo
+grafico_superpuesto <- ggplot(df1, aes(x = as.numeric(`AÑO DEL INCENDIO`), y = TOTAL_QUEMADO, fill = `CAUSA DEL INCENDIO`)) +
+  geom_bar(stat = "identity", position = "dodge", alpha = 0.7, width = 0.8) +
+  labs(
+    title = "Comparación de Área Quemada por Causa en Idaho",
+    subtitle = "Todas las causas superpuestas para comparación directa",
+    x = "Año del Incendio",
+    y = "Área Total Quemada (acres)",
+    fill = "Causa del Incendio"
+  ) +
+  theme_minimal() +
+  theme(
+    plot.title = element_text(hjust = 0.5, size = 16, face = "bold"),
+    plot.subtitle = element_text(hjust = 0.5, size = 12),
+    legend.position = "bottom",
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  ) +
+  scale_fill_brewer(palette = "Set1") +
+  scale_x_continuous(breaks = seq(min(df1$`AÑO DEL INCENDIO`), 
+                                  max(df1$`AÑO DEL INCENDIO`), 
+                                  by = 3)) + 
+  scale_y_continuous(labels = scales::comma)
+
+# Mostrar gráficos
+grafico_facetas
+grafico_superpuesto
+```

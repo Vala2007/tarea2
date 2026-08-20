@@ -1,0 +1,4394 @@
+<!DOCTYPE html>
+<html lang="" xml:lang="">
+<head>
+
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Punto 3 | Tarea 2</title>
+  <meta name="description" content="This is a minimal example of using the bookdown package to write a book. The output format for this example is bookdown::gitbook." />
+  <meta name="generator" content="bookdown 0.47 and GitBook 2.6.7" />
+
+  <meta property="og:title" content="Punto 3 | Tarea 2" />
+  <meta property="og:type" content="book" />
+  
+  <meta property="og:description" content="This is a minimal example of using the bookdown package to write a book. The output format for this example is bookdown::gitbook." />
+  <meta name="github-repo" content="rstudio/bookdown-demo" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Punto 3 | Tarea 2" />
+  
+  <meta name="twitter:description" content="This is a minimal example of using the bookdown package to write a book. The output format for this example is bookdown::gitbook." />
+  
+
+<meta name="author" content="Valamy Donado y Abraham Navarro" />
+
+
+<meta name="date" content="2026-08-19" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+  
+  
+<link rel="prev" href="punto-2.html"/>
+<link rel="next" href="punto-4.html"/>
+<script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
+<link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-table.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-bookdown.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-highlight.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-search.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-fontsettings.css" rel="stylesheet" />
+<link href="libs/gitbook-2.6.7/css/plugin-clipboard.css" rel="stylesheet" />
+
+
+
+
+
+
+
+
+<link href="libs/anchor-sections-1.1.0/anchor-sections.css" rel="stylesheet" />
+<link href="libs/anchor-sections-1.1.0/anchor-sections-hash.css" rel="stylesheet" />
+<script src="libs/anchor-sections-1.1.0/anchor-sections.js"></script>
+
+
+<style type="text/css">
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+  { counter-reset: source-line 0; }
+pre.numberSource code > span
+  { position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+  { content: counter(source-line);
+    position: relative; left: -1em; text-align: right; vertical-align: baseline;
+    border: none; display: inline-block;
+    -webkit-touch-callout: none; -webkit-user-select: none;
+    -khtml-user-select: none; -moz-user-select: none;
+    -ms-user-select: none; user-select: none;
+    padding: 0 4px; width: 4em;
+    color: #aaaaaa;
+  }
+pre.numberSource { margin-left: 3em; border-left: 1px solid #aaaaaa;  padding-left: 4px; }
+div.sourceCode
+  {   }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+code span.al { color: #ff0000; font-weight: bold; } /* Alert */
+code span.an { color: #60a0b0; font-weight: bold; font-style: italic; } /* Annotation */
+code span.at { color: #7d9029; } /* Attribute */
+code span.bn { color: #40a070; } /* BaseN */
+code span.bu { color: #008000; } /* BuiltIn */
+code span.cf { color: #007020; font-weight: bold; } /* ControlFlow */
+code span.ch { color: #4070a0; } /* Char */
+code span.cn { color: #880000; } /* Constant */
+code span.co { color: #60a0b0; font-style: italic; } /* Comment */
+code span.cv { color: #60a0b0; font-weight: bold; font-style: italic; } /* CommentVar */
+code span.do { color: #ba2121; font-style: italic; } /* Documentation */
+code span.dt { color: #902000; } /* DataType */
+code span.dv { color: #40a070; } /* DecVal */
+code span.er { color: #ff0000; font-weight: bold; } /* Error */
+code span.ex { } /* Extension */
+code span.fl { color: #40a070; } /* Float */
+code span.fu { color: #06287e; } /* Function */
+code span.im { color: #008000; font-weight: bold; } /* Import */
+code span.in { color: #60a0b0; font-weight: bold; font-style: italic; } /* Information */
+code span.kw { color: #007020; font-weight: bold; } /* Keyword */
+code span.op { color: #666666; } /* Operator */
+code span.ot { color: #007020; } /* Other */
+code span.pp { color: #bc7a00; } /* Preprocessor */
+code span.sc { color: #4070a0; } /* SpecialChar */
+code span.ss { color: #bb6688; } /* SpecialString */
+code span.st { color: #4070a0; } /* String */
+code span.va { color: #19177c; } /* Variable */
+code span.vs { color: #4070a0; } /* VerbatimString */
+code span.wa { color: #60a0b0; font-weight: bold; font-style: italic; } /* Warning */
+</style>
+
+<style type="text/css">
+  
+  div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+</style>
+
+<link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+
+<body>
+
+
+
+  <div class="book without-animation with-summary font-size-2 font-family-1" data-basepath=".">
+
+    <div class="book-summary">
+      <nav role="navigation">
+
+<ul class="summary">
+<li><a href="./">A Minimal Book Example</a></li>
+
+<li class="divider"></li>
+<li class="chapter" data-level="" data-path="index.html"><a href="index.html"><i class="fa fa-check"></i>Librerías</a></li>
+<li class="chapter" data-level="" data-path="punto-1.html"><a href="punto-1.html"><i class="fa fa-check"></i>Punto 1</a></li>
+<li class="chapter" data-level="" data-path="punto-2.html"><a href="punto-2.html"><i class="fa fa-check"></i>Punto 2</a></li>
+<li class="chapter" data-level="" data-path="punto-3.html"><a href="punto-3.html"><i class="fa fa-check"></i>Punto 3</a></li>
+<li class="chapter" data-level="" data-path="punto-4.html"><a href="punto-4.html"><i class="fa fa-check"></i>Punto 4</a></li>
+<li class="chapter" data-level="" data-path="final-words.html"><a href="final-words.html"><i class="fa fa-check"></i>Final Words</a></li>
+<li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
+<li class="divider"></li>
+<li><a href="https://github.com/rstudio/bookdown" target="blank">Published with bookdown</a></li>
+
+</ul>
+
+      </nav>
+    </div>
+
+    <div class="book-body">
+      <div class="body-inner">
+        <div class="book-header" role="navigation">
+          <h1>
+            <i class="fa fa-circle-o-notch fa-spin"></i><a href="./">Tarea 2</a>
+          </h1>
+        </div>
+
+        <div class="page-wrapper" tabindex="-1" role="main">
+          <div class="page-inner">
+
+            <section class="normal" id="section-">
+<div id="punto-3" class="section level1 hasAnchor">
+<h1>Punto 3<a href="punto-3.html#punto-3" class="anchor-section" aria-label="Anchor link to header"></a></h1>
+<p>Considere el conjunto de datos us_state_population.tsv ubicado en la carpeta de datos de Python de github. Repita el procedimiento planteado en cada ítem de esta sección para obtener el nuevo dataframe con las nuevas columnas Year y Population. Realice unión y separación utilizando las columnas State y Code.</p>
+<div class="sourceCode" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="punto-3.html#cb2-1" tabindex="-1"></a><span class="fu">library</span>(readr)</span>
+<span id="cb2-2"><a href="punto-3.html#cb2-2" tabindex="-1"></a>df3 <span class="ot">&lt;-</span> <span class="fu">read_delim</span>(<span class="st">&quot;C:/Users/ASUS/Downloads/us_state_population.tsv&quot;</span>, </span>
+<span id="cb2-3"><a href="punto-3.html#cb2-3" tabindex="-1"></a>    <span class="at">delim =</span> <span class="st">&quot;</span><span class="sc">\t</span><span class="st">&quot;</span>, <span class="at">escape_double =</span> <span class="cn">FALSE</span>, </span>
+<span id="cb2-4"><a href="punto-3.html#cb2-4" tabindex="-1"></a>    <span class="at">trim_ws =</span> <span class="cn">TRUE</span>)</span></code></pre></div>
+<pre><code>## Rows: 51 Columns: 11
+## ── Column specification ────────────────────────────────────────────────────────
+## Delimiter: &quot;\t&quot;
+## chr (2): State, Code
+## dbl (9): 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018
+## 
+## ℹ Use `spec()` to retrieve the full column specification for this data.
+## ℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.</code></pre>
+<div class="sourceCode" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="punto-3.html#cb4-1" tabindex="-1"></a><span class="fu">spec</span>(df3)        </span></code></pre></div>
+<pre><code>## cols(
+##   State = col_character(),
+##   Code = col_character(),
+##   `2010` = col_double(),
+##   `2011` = col_double(),
+##   `2012` = col_double(),
+##   `2013` = col_double(),
+##   `2014` = col_double(),
+##   `2015` = col_double(),
+##   `2016` = col_double(),
+##   `2017` = col_double(),
+##   `2018` = col_double()
+## )</code></pre>
+<div class="sourceCode" id="cb6"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb6-1"><a href="punto-3.html#cb6-1" tabindex="-1"></a><span class="fu">head</span>(df3)</span></code></pre></div>
+<pre><code>## # A tibble: 6 × 11
+##   State     Code  `2010` `2011` `2012` `2013` `2014` `2015` `2016` `2017` `2018`
+##   &lt;chr&gt;     &lt;chr&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;  &lt;dbl&gt;
+## 1 Alabama   AL    4.79e6 4.80e6 4.82e6 4.83e6 4.84e6 4.85e6 4.86e6 4.88e6 4.89e6
+## 2 Alaska    AK    7.14e5 7.22e5 7.30e5 7.37e5 7.36e5 7.38e5 7.42e5 7.40e5 7.37e5
+## 3 Arizona   AZ    6.41e6 6.47e6 6.56e6 6.63e6 6.73e6 6.83e6 6.95e6 7.05e6 7.17e6
+## 4 Arkansas  AR    2.92e6 2.94e6 2.95e6 2.96e6 2.97e6 2.98e6 2.99e6 3.00e6 3.01e6
+## 5 Californ… CA    3.73e7 3.76e7 3.80e7 3.83e7 3.86e7 3.90e7 3.92e7 3.94e7 3.96e7
+## 6 Colorado  CO    5.05e6 5.12e6 5.19e6 5.27e6 5.35e6 5.45e6 5.54e6 5.62e6 5.70e6</code></pre>
+<div class="sourceCode" id="cb8"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb8-1"><a href="punto-3.html#cb8-1" tabindex="-1"></a>df3uni <span class="ot">=</span> <span class="fu">unite</span>(df3, <span class="st">&quot;State_Code&quot;</span>, State, Code)</span>
+<span id="cb8-2"><a href="punto-3.html#cb8-2" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(df3uni)</span></code></pre></div>
+<table>
+<colgroup>
+<col width="22%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">State_Code</th>
+<th align="right">2010</th>
+<th align="right">2011</th>
+<th align="right">2012</th>
+<th align="right">2013</th>
+<th align="right">2014</th>
+<th align="right">2015</th>
+<th align="right">2016</th>
+<th align="right">2017</th>
+<th align="right">2018</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Alabama_AL</td>
+<td align="right">4785448</td>
+<td align="right">4798834</td>
+<td align="right">4815564</td>
+<td align="right">4830460</td>
+<td align="right">4842481</td>
+<td align="right">4853160</td>
+<td align="right">4864745</td>
+<td align="right">4875120</td>
+<td align="right">4887871</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska_AK</td>
+<td align="right">713906</td>
+<td align="right">722038</td>
+<td align="right">730399</td>
+<td align="right">737045</td>
+<td align="right">736307</td>
+<td align="right">737547</td>
+<td align="right">741504</td>
+<td align="right">739786</td>
+<td align="right">737438</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona_AZ</td>
+<td align="right">6407774</td>
+<td align="right">6473497</td>
+<td align="right">6556629</td>
+<td align="right">6634999</td>
+<td align="right">6733840</td>
+<td align="right">6833596</td>
+<td align="right">6945452</td>
+<td align="right">7048876</td>
+<td align="right">7171646</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas_AR</td>
+<td align="right">2921978</td>
+<td align="right">2940407</td>
+<td align="right">2952109</td>
+<td align="right">2959549</td>
+<td align="right">2967726</td>
+<td align="right">2978407</td>
+<td align="right">2990410</td>
+<td align="right">3002997</td>
+<td align="right">3013825</td>
+</tr>
+<tr class="odd">
+<td align="left">California_CA</td>
+<td align="right">37320903</td>
+<td align="right">37641823</td>
+<td align="right">37960782</td>
+<td align="right">38280824</td>
+<td align="right">38625139</td>
+<td align="right">38953142</td>
+<td align="right">39209127</td>
+<td align="right">39399349</td>
+<td align="right">39557045</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado_CO</td>
+<td align="right">5048281</td>
+<td align="right">5121771</td>
+<td align="right">5193721</td>
+<td align="right">5270482</td>
+<td align="right">5351218</td>
+<td align="right">5452107</td>
+<td align="right">5540921</td>
+<td align="right">5615902</td>
+<td align="right">5695564</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut_CT</td>
+<td align="right">3579125</td>
+<td align="right">3588023</td>
+<td align="right">3594395</td>
+<td align="right">3594915</td>
+<td align="right">3594783</td>
+<td align="right">3587509</td>
+<td align="right">3578674</td>
+<td align="right">3573880</td>
+<td align="right">3572665</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware_DE</td>
+<td align="right">899595</td>
+<td align="right">907316</td>
+<td align="right">915188</td>
+<td align="right">923638</td>
+<td align="right">932596</td>
+<td align="right">941413</td>
+<td align="right">949216</td>
+<td align="right">957078</td>
+<td align="right">967171</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia_DC</td>
+<td align="right">605085</td>
+<td align="right">619602</td>
+<td align="right">634725</td>
+<td align="right">650431</td>
+<td align="right">662513</td>
+<td align="right">675254</td>
+<td align="right">686575</td>
+<td align="right">695691</td>
+<td align="right">702455</td>
+</tr>
+<tr class="even">
+<td align="left">Florida_FL</td>
+<td align="right">18845785</td>
+<td align="right">19093352</td>
+<td align="right">19326230</td>
+<td align="right">19563166</td>
+<td align="right">19860330</td>
+<td align="right">20224249</td>
+<td align="right">20629982</td>
+<td align="right">20976812</td>
+<td align="right">21299325</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia_GA</td>
+<td align="right">9711810</td>
+<td align="right">9801578</td>
+<td align="right">9901496</td>
+<td align="right">9973326</td>
+<td align="right">10069001</td>
+<td align="right">10181111</td>
+<td align="right">10304763</td>
+<td align="right">10413055</td>
+<td align="right">10519475</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii_HI</td>
+<td align="right">1363963</td>
+<td align="right">1379252</td>
+<td align="right">1394905</td>
+<td align="right">1408453</td>
+<td align="right">1414862</td>
+<td align="right">1422484</td>
+<td align="right">1428105</td>
+<td align="right">1424203</td>
+<td align="right">1420491</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho_ID</td>
+<td align="right">1570773</td>
+<td align="right">1583828</td>
+<td align="right">1595441</td>
+<td align="right">1611530</td>
+<td align="right">1631479</td>
+<td align="right">1651523</td>
+<td align="right">1682930</td>
+<td align="right">1718904</td>
+<td align="right">1754208</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois_IL</td>
+<td align="right">12840762</td>
+<td align="right">12867291</td>
+<td align="right">12884119</td>
+<td align="right">12898269</td>
+<td align="right">12888962</td>
+<td align="right">12864342</td>
+<td align="right">12826895</td>
+<td align="right">12786196</td>
+<td align="right">12741080</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana_IN</td>
+<td align="right">6490436</td>
+<td align="right">6516045</td>
+<td align="right">6537640</td>
+<td align="right">6568367</td>
+<td align="right">6593533</td>
+<td align="right">6608296</td>
+<td align="right">6633344</td>
+<td align="right">6660082</td>
+<td align="right">6691878</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa_IA</td>
+<td align="right">3050767</td>
+<td align="right">3066054</td>
+<td align="right">3076097</td>
+<td align="right">3093078</td>
+<td align="right">3109504</td>
+<td align="right">3121460</td>
+<td align="right">3131785</td>
+<td align="right">3143637</td>
+<td align="right">3156145</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas_KS</td>
+<td align="right">2858213</td>
+<td align="right">2869035</td>
+<td align="right">2885361</td>
+<td align="right">2893510</td>
+<td align="right">2900896</td>
+<td align="right">2909502</td>
+<td align="right">2911263</td>
+<td align="right">2910689</td>
+<td align="right">2911505</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky_KY</td>
+<td align="right">4348200</td>
+<td align="right">4369488</td>
+<td align="right">4386381</td>
+<td align="right">4404817</td>
+<td align="right">4414483</td>
+<td align="right">4425999</td>
+<td align="right">4438229</td>
+<td align="right">4453874</td>
+<td align="right">4468402</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana_LA</td>
+<td align="right">4544532</td>
+<td align="right">4575184</td>
+<td align="right">4600814</td>
+<td align="right">4624577</td>
+<td align="right">4644204</td>
+<td align="right">4664851</td>
+<td align="right">4678215</td>
+<td align="right">4670818</td>
+<td align="right">4659978</td>
+</tr>
+<tr class="even">
+<td align="left">Maine_ME</td>
+<td align="right">1327632</td>
+<td align="right">1328150</td>
+<td align="right">1327691</td>
+<td align="right">1328196</td>
+<td align="right">1330760</td>
+<td align="right">1328484</td>
+<td align="right">1331370</td>
+<td align="right">1335063</td>
+<td align="right">1338404</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland_MD</td>
+<td align="right">5788642</td>
+<td align="right">5838991</td>
+<td align="right">5887072</td>
+<td align="right">5923704</td>
+<td align="right">5958165</td>
+<td align="right">5986717</td>
+<td align="right">6004692</td>
+<td align="right">6024891</td>
+<td align="right">6042718</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts_MA</td>
+<td align="right">6566431</td>
+<td align="right">6613149</td>
+<td align="right">6663158</td>
+<td align="right">6713944</td>
+<td align="right">6763652</td>
+<td align="right">6795891</td>
+<td align="right">6826022</td>
+<td align="right">6863246</td>
+<td align="right">6902149</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan_MI</td>
+<td align="right">9877535</td>
+<td align="right">9881521</td>
+<td align="right">9896930</td>
+<td align="right">9913349</td>
+<td align="right">9930589</td>
+<td align="right">9932573</td>
+<td align="right">9951890</td>
+<td align="right">9976447</td>
+<td align="right">9995915</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota_MN</td>
+<td align="right">5310843</td>
+<td align="right">5345668</td>
+<td align="right">5376550</td>
+<td align="right">5413693</td>
+<td align="right">5451522</td>
+<td align="right">5482503</td>
+<td align="right">5523409</td>
+<td align="right">5568155</td>
+<td align="right">5611179</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi_MS</td>
+<td align="right">2970536</td>
+<td align="right">2978470</td>
+<td align="right">2983767</td>
+<td align="right">2988797</td>
+<td align="right">2990623</td>
+<td align="right">2988693</td>
+<td align="right">2988298</td>
+<td align="right">2989663</td>
+<td align="right">2986530</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri_MO</td>
+<td align="right">5995976</td>
+<td align="right">6009641</td>
+<td align="right">6024081</td>
+<td align="right">6040658</td>
+<td align="right">6056293</td>
+<td align="right">6071745</td>
+<td align="right">6087203</td>
+<td align="right">6108612</td>
+<td align="right">6126452</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana_MT</td>
+<td align="right">990722</td>
+<td align="right">997221</td>
+<td align="right">1003754</td>
+<td align="right">1013564</td>
+<td align="right">1021891</td>
+<td align="right">1030503</td>
+<td align="right">1040863</td>
+<td align="right">1053090</td>
+<td align="right">1062305</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska_NE</td>
+<td align="right">1829536</td>
+<td align="right">1840538</td>
+<td align="right">1853323</td>
+<td align="right">1865414</td>
+<td align="right">1879522</td>
+<td align="right">1891507</td>
+<td align="right">1905924</td>
+<td align="right">1917575</td>
+<td align="right">1929268</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada_NV</td>
+<td align="right">2702464</td>
+<td align="right">2712799</td>
+<td align="right">2744566</td>
+<td align="right">2776972</td>
+<td align="right">2819012</td>
+<td align="right">2868666</td>
+<td align="right">2919772</td>
+<td align="right">2972405</td>
+<td align="right">3034392</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire_NH</td>
+<td align="right">1316777</td>
+<td align="right">1319815</td>
+<td align="right">1323962</td>
+<td align="right">1326408</td>
+<td align="right">1333223</td>
+<td align="right">1336294</td>
+<td align="right">1342373</td>
+<td align="right">1349767</td>
+<td align="right">1356458</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey_NJ</td>
+<td align="right">8799624</td>
+<td align="right">8827783</td>
+<td align="right">8845483</td>
+<td align="right">8858362</td>
+<td align="right">8866780</td>
+<td align="right">8870869</td>
+<td align="right">8874516</td>
+<td align="right">8888543</td>
+<td align="right">8908520</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico_NM</td>
+<td align="right">2064588</td>
+<td align="right">2080395</td>
+<td align="right">2087549</td>
+<td align="right">2092792</td>
+<td align="right">2090342</td>
+<td align="right">2090211</td>
+<td align="right">2092789</td>
+<td align="right">2093395</td>
+<td align="right">2095428</td>
+</tr>
+<tr class="odd">
+<td align="left">New York_NY</td>
+<td align="right">19400080</td>
+<td align="right">19498514</td>
+<td align="right">19574549</td>
+<td align="right">19628043</td>
+<td align="right">19656330</td>
+<td align="right">19661411</td>
+<td align="right">19641589</td>
+<td align="right">19590719</td>
+<td align="right">19542209</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina_NC</td>
+<td align="right">9574293</td>
+<td align="right">9656754</td>
+<td align="right">9749123</td>
+<td align="right">9843599</td>
+<td align="right">9933944</td>
+<td align="right">10033079</td>
+<td align="right">10156679</td>
+<td align="right">10270800</td>
+<td align="right">10383620</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota_ND</td>
+<td align="right">674710</td>
+<td align="right">685136</td>
+<td align="right">701116</td>
+<td align="right">721999</td>
+<td align="right">737382</td>
+<td align="right">754022</td>
+<td align="right">754353</td>
+<td align="right">755176</td>
+<td align="right">760077</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio_OH</td>
+<td align="right">11539327</td>
+<td align="right">11543463</td>
+<td align="right">11548369</td>
+<td align="right">11576576</td>
+<td align="right">11602973</td>
+<td align="right">11617850</td>
+<td align="right">11635003</td>
+<td align="right">11664129</td>
+<td align="right">11689442</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma_OK</td>
+<td align="right">3759632</td>
+<td align="right">3787821</td>
+<td align="right">3818600</td>
+<td align="right">3853205</td>
+<td align="right">3878367</td>
+<td align="right">3909831</td>
+<td align="right">3926769</td>
+<td align="right">3932640</td>
+<td align="right">3943079</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon_OR</td>
+<td align="right">3837532</td>
+<td align="right">3871728</td>
+<td align="right">3899118</td>
+<td align="right">3922908</td>
+<td align="right">3964106</td>
+<td align="right">4016918</td>
+<td align="right">4091404</td>
+<td align="right">4146592</td>
+<td align="right">4190713</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania_PA</td>
+<td align="right">12711158</td>
+<td align="right">12744583</td>
+<td align="right">12766827</td>
+<td align="right">12776621</td>
+<td align="right">12789101</td>
+<td align="right">12785759</td>
+<td align="right">12783538</td>
+<td align="right">12790447</td>
+<td align="right">12807060</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island_RI</td>
+<td align="right">1053938</td>
+<td align="right">1053536</td>
+<td align="right">1054601</td>
+<td align="right">1055122</td>
+<td align="right">1056017</td>
+<td align="right">1056173</td>
+<td align="right">1057063</td>
+<td align="right">1056486</td>
+<td align="right">1057315</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina_SC</td>
+<td align="right">4635656</td>
+<td align="right">4671422</td>
+<td align="right">4717112</td>
+<td align="right">4764153</td>
+<td align="right">4823793</td>
+<td align="right">4892253</td>
+<td align="right">4958235</td>
+<td align="right">5021219</td>
+<td align="right">5084127</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota_SD</td>
+<td align="right">816165</td>
+<td align="right">823484</td>
+<td align="right">833496</td>
+<td align="right">842270</td>
+<td align="right">849088</td>
+<td align="right">853933</td>
+<td align="right">862890</td>
+<td align="right">873286</td>
+<td align="right">882235</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee_TN</td>
+<td align="right">6355301</td>
+<td align="right">6397410</td>
+<td align="right">6451281</td>
+<td align="right">6493432</td>
+<td align="right">6540826</td>
+<td align="right">6590808</td>
+<td align="right">6645011</td>
+<td align="right">6708794</td>
+<td align="right">6770010</td>
+</tr>
+<tr class="even">
+<td align="left">Texas_TX</td>
+<td align="right">25242679</td>
+<td align="right">25646227</td>
+<td align="right">26089620</td>
+<td align="right">26489464</td>
+<td align="right">26977142</td>
+<td align="right">27486814</td>
+<td align="right">27937492</td>
+<td align="right">28322717</td>
+<td align="right">28701845</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah_UT</td>
+<td align="right">2775334</td>
+<td align="right">2814216</td>
+<td align="right">2853467</td>
+<td align="right">2897927</td>
+<td align="right">2937399</td>
+<td align="right">2982497</td>
+<td align="right">3042613</td>
+<td align="right">3103118</td>
+<td align="right">3161105</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont_VT</td>
+<td align="right">625880</td>
+<td align="right">626979</td>
+<td align="right">626063</td>
+<td align="right">626212</td>
+<td align="right">625218</td>
+<td align="right">625197</td>
+<td align="right">623644</td>
+<td align="right">624525</td>
+<td align="right">626299</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia_VA</td>
+<td align="right">8023680</td>
+<td align="right">8100469</td>
+<td align="right">8185229</td>
+<td align="right">8253053</td>
+<td align="right">8312076</td>
+<td align="right">8362907</td>
+<td align="right">8410946</td>
+<td align="right">8465207</td>
+<td align="right">8517685</td>
+</tr>
+<tr class="even">
+<td align="left">Washington_WA</td>
+<td align="right">6742902</td>
+<td align="right">6821655</td>
+<td align="right">6892876</td>
+<td align="right">6962906</td>
+<td align="right">7052439</td>
+<td align="right">7163543</td>
+<td align="right">7294680</td>
+<td align="right">7425432</td>
+<td align="right">7535591</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia_WV</td>
+<td align="right">1854214</td>
+<td align="right">1856074</td>
+<td align="right">1856764</td>
+<td align="right">1853873</td>
+<td align="right">1849467</td>
+<td align="right">1841996</td>
+<td align="right">1830929</td>
+<td align="right">1817048</td>
+<td align="right">1805832</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin_WI</td>
+<td align="right">5690479</td>
+<td align="right">5704755</td>
+<td align="right">5719855</td>
+<td align="right">5736952</td>
+<td align="right">5751974</td>
+<td align="right">5761406</td>
+<td align="right">5772958</td>
+<td align="right">5792051</td>
+<td align="right">5813568</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming_WY</td>
+<td align="right">564483</td>
+<td align="right">567224</td>
+<td align="right">576270</td>
+<td align="right">582123</td>
+<td align="right">582548</td>
+<td align="right">585668</td>
+<td align="right">584290</td>
+<td align="right">578934</td>
+<td align="right">577737</td>
+</tr>
+</tbody>
+</table>
+<div class="sourceCode" id="cb9"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb9-1"><a href="punto-3.html#cb9-1" tabindex="-1"></a>df3sep <span class="ot">&lt;-</span> <span class="fu">separate</span>(</span>
+<span id="cb9-2"><a href="punto-3.html#cb9-2" tabindex="-1"></a>  df3uni,</span>
+<span id="cb9-3"><a href="punto-3.html#cb9-3" tabindex="-1"></a>  State_Code,</span>
+<span id="cb9-4"><a href="punto-3.html#cb9-4" tabindex="-1"></a>  <span class="at">into =</span> <span class="fu">c</span>(<span class="st">&quot;State&quot;</span>, <span class="st">&quot;Code&quot;</span>),</span>
+<span id="cb9-5"><a href="punto-3.html#cb9-5" tabindex="-1"></a>  <span class="at">sep =</span> <span class="st">&quot;_&quot;</span></span>
+<span id="cb9-6"><a href="punto-3.html#cb9-6" tabindex="-1"></a>)</span>
+<span id="cb9-7"><a href="punto-3.html#cb9-7" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(df3sep)</span></code></pre></div>
+<table>
+<colgroup>
+<col width="19%" />
+<col width="4%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+<col width="8%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th align="left">State</th>
+<th align="left">Code</th>
+<th align="right">2010</th>
+<th align="right">2011</th>
+<th align="right">2012</th>
+<th align="right">2013</th>
+<th align="right">2014</th>
+<th align="right">2015</th>
+<th align="right">2016</th>
+<th align="right">2017</th>
+<th align="right">2018</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="right">4785448</td>
+<td align="right">4798834</td>
+<td align="right">4815564</td>
+<td align="right">4830460</td>
+<td align="right">4842481</td>
+<td align="right">4853160</td>
+<td align="right">4864745</td>
+<td align="right">4875120</td>
+<td align="right">4887871</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="right">713906</td>
+<td align="right">722038</td>
+<td align="right">730399</td>
+<td align="right">737045</td>
+<td align="right">736307</td>
+<td align="right">737547</td>
+<td align="right">741504</td>
+<td align="right">739786</td>
+<td align="right">737438</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="right">6407774</td>
+<td align="right">6473497</td>
+<td align="right">6556629</td>
+<td align="right">6634999</td>
+<td align="right">6733840</td>
+<td align="right">6833596</td>
+<td align="right">6945452</td>
+<td align="right">7048876</td>
+<td align="right">7171646</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="right">2921978</td>
+<td align="right">2940407</td>
+<td align="right">2952109</td>
+<td align="right">2959549</td>
+<td align="right">2967726</td>
+<td align="right">2978407</td>
+<td align="right">2990410</td>
+<td align="right">3002997</td>
+<td align="right">3013825</td>
+</tr>
+<tr class="odd">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="right">37320903</td>
+<td align="right">37641823</td>
+<td align="right">37960782</td>
+<td align="right">38280824</td>
+<td align="right">38625139</td>
+<td align="right">38953142</td>
+<td align="right">39209127</td>
+<td align="right">39399349</td>
+<td align="right">39557045</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="right">5048281</td>
+<td align="right">5121771</td>
+<td align="right">5193721</td>
+<td align="right">5270482</td>
+<td align="right">5351218</td>
+<td align="right">5452107</td>
+<td align="right">5540921</td>
+<td align="right">5615902</td>
+<td align="right">5695564</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="right">3579125</td>
+<td align="right">3588023</td>
+<td align="right">3594395</td>
+<td align="right">3594915</td>
+<td align="right">3594783</td>
+<td align="right">3587509</td>
+<td align="right">3578674</td>
+<td align="right">3573880</td>
+<td align="right">3572665</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="right">899595</td>
+<td align="right">907316</td>
+<td align="right">915188</td>
+<td align="right">923638</td>
+<td align="right">932596</td>
+<td align="right">941413</td>
+<td align="right">949216</td>
+<td align="right">957078</td>
+<td align="right">967171</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="right">605085</td>
+<td align="right">619602</td>
+<td align="right">634725</td>
+<td align="right">650431</td>
+<td align="right">662513</td>
+<td align="right">675254</td>
+<td align="right">686575</td>
+<td align="right">695691</td>
+<td align="right">702455</td>
+</tr>
+<tr class="even">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="right">18845785</td>
+<td align="right">19093352</td>
+<td align="right">19326230</td>
+<td align="right">19563166</td>
+<td align="right">19860330</td>
+<td align="right">20224249</td>
+<td align="right">20629982</td>
+<td align="right">20976812</td>
+<td align="right">21299325</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="right">9711810</td>
+<td align="right">9801578</td>
+<td align="right">9901496</td>
+<td align="right">9973326</td>
+<td align="right">10069001</td>
+<td align="right">10181111</td>
+<td align="right">10304763</td>
+<td align="right">10413055</td>
+<td align="right">10519475</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="right">1363963</td>
+<td align="right">1379252</td>
+<td align="right">1394905</td>
+<td align="right">1408453</td>
+<td align="right">1414862</td>
+<td align="right">1422484</td>
+<td align="right">1428105</td>
+<td align="right">1424203</td>
+<td align="right">1420491</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="right">1570773</td>
+<td align="right">1583828</td>
+<td align="right">1595441</td>
+<td align="right">1611530</td>
+<td align="right">1631479</td>
+<td align="right">1651523</td>
+<td align="right">1682930</td>
+<td align="right">1718904</td>
+<td align="right">1754208</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="right">12840762</td>
+<td align="right">12867291</td>
+<td align="right">12884119</td>
+<td align="right">12898269</td>
+<td align="right">12888962</td>
+<td align="right">12864342</td>
+<td align="right">12826895</td>
+<td align="right">12786196</td>
+<td align="right">12741080</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="right">6490436</td>
+<td align="right">6516045</td>
+<td align="right">6537640</td>
+<td align="right">6568367</td>
+<td align="right">6593533</td>
+<td align="right">6608296</td>
+<td align="right">6633344</td>
+<td align="right">6660082</td>
+<td align="right">6691878</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="right">3050767</td>
+<td align="right">3066054</td>
+<td align="right">3076097</td>
+<td align="right">3093078</td>
+<td align="right">3109504</td>
+<td align="right">3121460</td>
+<td align="right">3131785</td>
+<td align="right">3143637</td>
+<td align="right">3156145</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="right">2858213</td>
+<td align="right">2869035</td>
+<td align="right">2885361</td>
+<td align="right">2893510</td>
+<td align="right">2900896</td>
+<td align="right">2909502</td>
+<td align="right">2911263</td>
+<td align="right">2910689</td>
+<td align="right">2911505</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="right">4348200</td>
+<td align="right">4369488</td>
+<td align="right">4386381</td>
+<td align="right">4404817</td>
+<td align="right">4414483</td>
+<td align="right">4425999</td>
+<td align="right">4438229</td>
+<td align="right">4453874</td>
+<td align="right">4468402</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="right">4544532</td>
+<td align="right">4575184</td>
+<td align="right">4600814</td>
+<td align="right">4624577</td>
+<td align="right">4644204</td>
+<td align="right">4664851</td>
+<td align="right">4678215</td>
+<td align="right">4670818</td>
+<td align="right">4659978</td>
+</tr>
+<tr class="even">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="right">1327632</td>
+<td align="right">1328150</td>
+<td align="right">1327691</td>
+<td align="right">1328196</td>
+<td align="right">1330760</td>
+<td align="right">1328484</td>
+<td align="right">1331370</td>
+<td align="right">1335063</td>
+<td align="right">1338404</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="right">5788642</td>
+<td align="right">5838991</td>
+<td align="right">5887072</td>
+<td align="right">5923704</td>
+<td align="right">5958165</td>
+<td align="right">5986717</td>
+<td align="right">6004692</td>
+<td align="right">6024891</td>
+<td align="right">6042718</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="right">6566431</td>
+<td align="right">6613149</td>
+<td align="right">6663158</td>
+<td align="right">6713944</td>
+<td align="right">6763652</td>
+<td align="right">6795891</td>
+<td align="right">6826022</td>
+<td align="right">6863246</td>
+<td align="right">6902149</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="right">9877535</td>
+<td align="right">9881521</td>
+<td align="right">9896930</td>
+<td align="right">9913349</td>
+<td align="right">9930589</td>
+<td align="right">9932573</td>
+<td align="right">9951890</td>
+<td align="right">9976447</td>
+<td align="right">9995915</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="right">5310843</td>
+<td align="right">5345668</td>
+<td align="right">5376550</td>
+<td align="right">5413693</td>
+<td align="right">5451522</td>
+<td align="right">5482503</td>
+<td align="right">5523409</td>
+<td align="right">5568155</td>
+<td align="right">5611179</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="right">2970536</td>
+<td align="right">2978470</td>
+<td align="right">2983767</td>
+<td align="right">2988797</td>
+<td align="right">2990623</td>
+<td align="right">2988693</td>
+<td align="right">2988298</td>
+<td align="right">2989663</td>
+<td align="right">2986530</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="right">5995976</td>
+<td align="right">6009641</td>
+<td align="right">6024081</td>
+<td align="right">6040658</td>
+<td align="right">6056293</td>
+<td align="right">6071745</td>
+<td align="right">6087203</td>
+<td align="right">6108612</td>
+<td align="right">6126452</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="right">990722</td>
+<td align="right">997221</td>
+<td align="right">1003754</td>
+<td align="right">1013564</td>
+<td align="right">1021891</td>
+<td align="right">1030503</td>
+<td align="right">1040863</td>
+<td align="right">1053090</td>
+<td align="right">1062305</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="right">1829536</td>
+<td align="right">1840538</td>
+<td align="right">1853323</td>
+<td align="right">1865414</td>
+<td align="right">1879522</td>
+<td align="right">1891507</td>
+<td align="right">1905924</td>
+<td align="right">1917575</td>
+<td align="right">1929268</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="right">2702464</td>
+<td align="right">2712799</td>
+<td align="right">2744566</td>
+<td align="right">2776972</td>
+<td align="right">2819012</td>
+<td align="right">2868666</td>
+<td align="right">2919772</td>
+<td align="right">2972405</td>
+<td align="right">3034392</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="right">1316777</td>
+<td align="right">1319815</td>
+<td align="right">1323962</td>
+<td align="right">1326408</td>
+<td align="right">1333223</td>
+<td align="right">1336294</td>
+<td align="right">1342373</td>
+<td align="right">1349767</td>
+<td align="right">1356458</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="right">8799624</td>
+<td align="right">8827783</td>
+<td align="right">8845483</td>
+<td align="right">8858362</td>
+<td align="right">8866780</td>
+<td align="right">8870869</td>
+<td align="right">8874516</td>
+<td align="right">8888543</td>
+<td align="right">8908520</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="right">2064588</td>
+<td align="right">2080395</td>
+<td align="right">2087549</td>
+<td align="right">2092792</td>
+<td align="right">2090342</td>
+<td align="right">2090211</td>
+<td align="right">2092789</td>
+<td align="right">2093395</td>
+<td align="right">2095428</td>
+</tr>
+<tr class="odd">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="right">19400080</td>
+<td align="right">19498514</td>
+<td align="right">19574549</td>
+<td align="right">19628043</td>
+<td align="right">19656330</td>
+<td align="right">19661411</td>
+<td align="right">19641589</td>
+<td align="right">19590719</td>
+<td align="right">19542209</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="right">9574293</td>
+<td align="right">9656754</td>
+<td align="right">9749123</td>
+<td align="right">9843599</td>
+<td align="right">9933944</td>
+<td align="right">10033079</td>
+<td align="right">10156679</td>
+<td align="right">10270800</td>
+<td align="right">10383620</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="right">674710</td>
+<td align="right">685136</td>
+<td align="right">701116</td>
+<td align="right">721999</td>
+<td align="right">737382</td>
+<td align="right">754022</td>
+<td align="right">754353</td>
+<td align="right">755176</td>
+<td align="right">760077</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="right">11539327</td>
+<td align="right">11543463</td>
+<td align="right">11548369</td>
+<td align="right">11576576</td>
+<td align="right">11602973</td>
+<td align="right">11617850</td>
+<td align="right">11635003</td>
+<td align="right">11664129</td>
+<td align="right">11689442</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="right">3759632</td>
+<td align="right">3787821</td>
+<td align="right">3818600</td>
+<td align="right">3853205</td>
+<td align="right">3878367</td>
+<td align="right">3909831</td>
+<td align="right">3926769</td>
+<td align="right">3932640</td>
+<td align="right">3943079</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="right">3837532</td>
+<td align="right">3871728</td>
+<td align="right">3899118</td>
+<td align="right">3922908</td>
+<td align="right">3964106</td>
+<td align="right">4016918</td>
+<td align="right">4091404</td>
+<td align="right">4146592</td>
+<td align="right">4190713</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="right">12711158</td>
+<td align="right">12744583</td>
+<td align="right">12766827</td>
+<td align="right">12776621</td>
+<td align="right">12789101</td>
+<td align="right">12785759</td>
+<td align="right">12783538</td>
+<td align="right">12790447</td>
+<td align="right">12807060</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="right">1053938</td>
+<td align="right">1053536</td>
+<td align="right">1054601</td>
+<td align="right">1055122</td>
+<td align="right">1056017</td>
+<td align="right">1056173</td>
+<td align="right">1057063</td>
+<td align="right">1056486</td>
+<td align="right">1057315</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="right">4635656</td>
+<td align="right">4671422</td>
+<td align="right">4717112</td>
+<td align="right">4764153</td>
+<td align="right">4823793</td>
+<td align="right">4892253</td>
+<td align="right">4958235</td>
+<td align="right">5021219</td>
+<td align="right">5084127</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="right">816165</td>
+<td align="right">823484</td>
+<td align="right">833496</td>
+<td align="right">842270</td>
+<td align="right">849088</td>
+<td align="right">853933</td>
+<td align="right">862890</td>
+<td align="right">873286</td>
+<td align="right">882235</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="right">6355301</td>
+<td align="right">6397410</td>
+<td align="right">6451281</td>
+<td align="right">6493432</td>
+<td align="right">6540826</td>
+<td align="right">6590808</td>
+<td align="right">6645011</td>
+<td align="right">6708794</td>
+<td align="right">6770010</td>
+</tr>
+<tr class="even">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="right">25242679</td>
+<td align="right">25646227</td>
+<td align="right">26089620</td>
+<td align="right">26489464</td>
+<td align="right">26977142</td>
+<td align="right">27486814</td>
+<td align="right">27937492</td>
+<td align="right">28322717</td>
+<td align="right">28701845</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="right">2775334</td>
+<td align="right">2814216</td>
+<td align="right">2853467</td>
+<td align="right">2897927</td>
+<td align="right">2937399</td>
+<td align="right">2982497</td>
+<td align="right">3042613</td>
+<td align="right">3103118</td>
+<td align="right">3161105</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="right">625880</td>
+<td align="right">626979</td>
+<td align="right">626063</td>
+<td align="right">626212</td>
+<td align="right">625218</td>
+<td align="right">625197</td>
+<td align="right">623644</td>
+<td align="right">624525</td>
+<td align="right">626299</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="right">8023680</td>
+<td align="right">8100469</td>
+<td align="right">8185229</td>
+<td align="right">8253053</td>
+<td align="right">8312076</td>
+<td align="right">8362907</td>
+<td align="right">8410946</td>
+<td align="right">8465207</td>
+<td align="right">8517685</td>
+</tr>
+<tr class="even">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="right">6742902</td>
+<td align="right">6821655</td>
+<td align="right">6892876</td>
+<td align="right">6962906</td>
+<td align="right">7052439</td>
+<td align="right">7163543</td>
+<td align="right">7294680</td>
+<td align="right">7425432</td>
+<td align="right">7535591</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="right">1854214</td>
+<td align="right">1856074</td>
+<td align="right">1856764</td>
+<td align="right">1853873</td>
+<td align="right">1849467</td>
+<td align="right">1841996</td>
+<td align="right">1830929</td>
+<td align="right">1817048</td>
+<td align="right">1805832</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="right">5690479</td>
+<td align="right">5704755</td>
+<td align="right">5719855</td>
+<td align="right">5736952</td>
+<td align="right">5751974</td>
+<td align="right">5761406</td>
+<td align="right">5772958</td>
+<td align="right">5792051</td>
+<td align="right">5813568</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="right">564483</td>
+<td align="right">567224</td>
+<td align="right">576270</td>
+<td align="right">582123</td>
+<td align="right">582548</td>
+<td align="right">585668</td>
+<td align="right">584290</td>
+<td align="right">578934</td>
+<td align="right">577737</td>
+</tr>
+</tbody>
+</table>
+<div class="sourceCode" id="cb10"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb10-1"><a href="punto-3.html#cb10-1" tabindex="-1"></a>df3gather <span class="ot">&lt;-</span> df3 <span class="sc">%&gt;%</span></span>
+<span id="cb10-2"><a href="punto-3.html#cb10-2" tabindex="-1"></a>  <span class="fu">gather</span>(</span>
+<span id="cb10-3"><a href="punto-3.html#cb10-3" tabindex="-1"></a>    <span class="at">key =</span> <span class="st">&quot;Year&quot;</span>,</span>
+<span id="cb10-4"><a href="punto-3.html#cb10-4" tabindex="-1"></a>    <span class="at">value =</span> <span class="st">&quot;Population&quot;</span>,</span>
+<span id="cb10-5"><a href="punto-3.html#cb10-5" tabindex="-1"></a>    <span class="st">`</span><span class="at">2010</span><span class="st">`</span><span class="sc">:</span><span class="st">`</span><span class="at">2018</span><span class="st">`</span></span>
+<span id="cb10-6"><a href="punto-3.html#cb10-6" tabindex="-1"></a>  )</span>
+<span id="cb10-7"><a href="punto-3.html#cb10-7" tabindex="-1"></a></span>
+<span id="cb10-8"><a href="punto-3.html#cb10-8" tabindex="-1"></a>knitr<span class="sc">::</span><span class="fu">kable</span>(df3gather)</span></code></pre></div>
+<table>
+<thead>
+<tr class="header">
+<th align="left">State</th>
+<th align="left">Code</th>
+<th align="left">Year</th>
+<th align="right">Population</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2010</td>
+<td align="right">4785448</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2010</td>
+<td align="right">713906</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2010</td>
+<td align="right">6407774</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2010</td>
+<td align="right">2921978</td>
+</tr>
+<tr class="odd">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2010</td>
+<td align="right">37320903</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2010</td>
+<td align="right">5048281</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2010</td>
+<td align="right">3579125</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2010</td>
+<td align="right">899595</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2010</td>
+<td align="right">605085</td>
+</tr>
+<tr class="even">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2010</td>
+<td align="right">18845785</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2010</td>
+<td align="right">9711810</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2010</td>
+<td align="right">1363963</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2010</td>
+<td align="right">1570773</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2010</td>
+<td align="right">12840762</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2010</td>
+<td align="right">6490436</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2010</td>
+<td align="right">3050767</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2010</td>
+<td align="right">2858213</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2010</td>
+<td align="right">4348200</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2010</td>
+<td align="right">4544532</td>
+</tr>
+<tr class="even">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2010</td>
+<td align="right">1327632</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2010</td>
+<td align="right">5788642</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2010</td>
+<td align="right">6566431</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2010</td>
+<td align="right">9877535</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2010</td>
+<td align="right">5310843</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2010</td>
+<td align="right">2970536</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2010</td>
+<td align="right">5995976</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2010</td>
+<td align="right">990722</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2010</td>
+<td align="right">1829536</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2010</td>
+<td align="right">2702464</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2010</td>
+<td align="right">1316777</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2010</td>
+<td align="right">8799624</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2010</td>
+<td align="right">2064588</td>
+</tr>
+<tr class="odd">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2010</td>
+<td align="right">19400080</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2010</td>
+<td align="right">9574293</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2010</td>
+<td align="right">674710</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2010</td>
+<td align="right">11539327</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2010</td>
+<td align="right">3759632</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2010</td>
+<td align="right">3837532</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2010</td>
+<td align="right">12711158</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2010</td>
+<td align="right">1053938</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2010</td>
+<td align="right">4635656</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2010</td>
+<td align="right">816165</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2010</td>
+<td align="right">6355301</td>
+</tr>
+<tr class="even">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2010</td>
+<td align="right">25242679</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2010</td>
+<td align="right">2775334</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2010</td>
+<td align="right">625880</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2010</td>
+<td align="right">8023680</td>
+</tr>
+<tr class="even">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2010</td>
+<td align="right">6742902</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2010</td>
+<td align="right">1854214</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2010</td>
+<td align="right">5690479</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2010</td>
+<td align="right">564483</td>
+</tr>
+<tr class="even">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2011</td>
+<td align="right">4798834</td>
+</tr>
+<tr class="odd">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2011</td>
+<td align="right">722038</td>
+</tr>
+<tr class="even">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2011</td>
+<td align="right">6473497</td>
+</tr>
+<tr class="odd">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2011</td>
+<td align="right">2940407</td>
+</tr>
+<tr class="even">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2011</td>
+<td align="right">37641823</td>
+</tr>
+<tr class="odd">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2011</td>
+<td align="right">5121771</td>
+</tr>
+<tr class="even">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2011</td>
+<td align="right">3588023</td>
+</tr>
+<tr class="odd">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2011</td>
+<td align="right">907316</td>
+</tr>
+<tr class="even">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2011</td>
+<td align="right">619602</td>
+</tr>
+<tr class="odd">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2011</td>
+<td align="right">19093352</td>
+</tr>
+<tr class="even">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2011</td>
+<td align="right">9801578</td>
+</tr>
+<tr class="odd">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2011</td>
+<td align="right">1379252</td>
+</tr>
+<tr class="even">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2011</td>
+<td align="right">1583828</td>
+</tr>
+<tr class="odd">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2011</td>
+<td align="right">12867291</td>
+</tr>
+<tr class="even">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2011</td>
+<td align="right">6516045</td>
+</tr>
+<tr class="odd">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2011</td>
+<td align="right">3066054</td>
+</tr>
+<tr class="even">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2011</td>
+<td align="right">2869035</td>
+</tr>
+<tr class="odd">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2011</td>
+<td align="right">4369488</td>
+</tr>
+<tr class="even">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2011</td>
+<td align="right">4575184</td>
+</tr>
+<tr class="odd">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2011</td>
+<td align="right">1328150</td>
+</tr>
+<tr class="even">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2011</td>
+<td align="right">5838991</td>
+</tr>
+<tr class="odd">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2011</td>
+<td align="right">6613149</td>
+</tr>
+<tr class="even">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2011</td>
+<td align="right">9881521</td>
+</tr>
+<tr class="odd">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2011</td>
+<td align="right">5345668</td>
+</tr>
+<tr class="even">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2011</td>
+<td align="right">2978470</td>
+</tr>
+<tr class="odd">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2011</td>
+<td align="right">6009641</td>
+</tr>
+<tr class="even">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2011</td>
+<td align="right">997221</td>
+</tr>
+<tr class="odd">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2011</td>
+<td align="right">1840538</td>
+</tr>
+<tr class="even">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2011</td>
+<td align="right">2712799</td>
+</tr>
+<tr class="odd">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2011</td>
+<td align="right">1319815</td>
+</tr>
+<tr class="even">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2011</td>
+<td align="right">8827783</td>
+</tr>
+<tr class="odd">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2011</td>
+<td align="right">2080395</td>
+</tr>
+<tr class="even">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2011</td>
+<td align="right">19498514</td>
+</tr>
+<tr class="odd">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2011</td>
+<td align="right">9656754</td>
+</tr>
+<tr class="even">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2011</td>
+<td align="right">685136</td>
+</tr>
+<tr class="odd">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2011</td>
+<td align="right">11543463</td>
+</tr>
+<tr class="even">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2011</td>
+<td align="right">3787821</td>
+</tr>
+<tr class="odd">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2011</td>
+<td align="right">3871728</td>
+</tr>
+<tr class="even">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2011</td>
+<td align="right">12744583</td>
+</tr>
+<tr class="odd">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2011</td>
+<td align="right">1053536</td>
+</tr>
+<tr class="even">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2011</td>
+<td align="right">4671422</td>
+</tr>
+<tr class="odd">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2011</td>
+<td align="right">823484</td>
+</tr>
+<tr class="even">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2011</td>
+<td align="right">6397410</td>
+</tr>
+<tr class="odd">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2011</td>
+<td align="right">25646227</td>
+</tr>
+<tr class="even">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2011</td>
+<td align="right">2814216</td>
+</tr>
+<tr class="odd">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2011</td>
+<td align="right">626979</td>
+</tr>
+<tr class="even">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2011</td>
+<td align="right">8100469</td>
+</tr>
+<tr class="odd">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2011</td>
+<td align="right">6821655</td>
+</tr>
+<tr class="even">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2011</td>
+<td align="right">1856074</td>
+</tr>
+<tr class="odd">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2011</td>
+<td align="right">5704755</td>
+</tr>
+<tr class="even">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2011</td>
+<td align="right">567224</td>
+</tr>
+<tr class="odd">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2012</td>
+<td align="right">4815564</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2012</td>
+<td align="right">730399</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2012</td>
+<td align="right">6556629</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2012</td>
+<td align="right">2952109</td>
+</tr>
+<tr class="odd">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2012</td>
+<td align="right">37960782</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2012</td>
+<td align="right">5193721</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2012</td>
+<td align="right">3594395</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2012</td>
+<td align="right">915188</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2012</td>
+<td align="right">634725</td>
+</tr>
+<tr class="even">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2012</td>
+<td align="right">19326230</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2012</td>
+<td align="right">9901496</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2012</td>
+<td align="right">1394905</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2012</td>
+<td align="right">1595441</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2012</td>
+<td align="right">12884119</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2012</td>
+<td align="right">6537640</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2012</td>
+<td align="right">3076097</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2012</td>
+<td align="right">2885361</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2012</td>
+<td align="right">4386381</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2012</td>
+<td align="right">4600814</td>
+</tr>
+<tr class="even">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2012</td>
+<td align="right">1327691</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2012</td>
+<td align="right">5887072</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2012</td>
+<td align="right">6663158</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2012</td>
+<td align="right">9896930</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2012</td>
+<td align="right">5376550</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2012</td>
+<td align="right">2983767</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2012</td>
+<td align="right">6024081</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2012</td>
+<td align="right">1003754</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2012</td>
+<td align="right">1853323</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2012</td>
+<td align="right">2744566</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2012</td>
+<td align="right">1323962</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2012</td>
+<td align="right">8845483</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2012</td>
+<td align="right">2087549</td>
+</tr>
+<tr class="odd">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2012</td>
+<td align="right">19574549</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2012</td>
+<td align="right">9749123</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2012</td>
+<td align="right">701116</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2012</td>
+<td align="right">11548369</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2012</td>
+<td align="right">3818600</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2012</td>
+<td align="right">3899118</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2012</td>
+<td align="right">12766827</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2012</td>
+<td align="right">1054601</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2012</td>
+<td align="right">4717112</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2012</td>
+<td align="right">833496</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2012</td>
+<td align="right">6451281</td>
+</tr>
+<tr class="even">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2012</td>
+<td align="right">26089620</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2012</td>
+<td align="right">2853467</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2012</td>
+<td align="right">626063</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2012</td>
+<td align="right">8185229</td>
+</tr>
+<tr class="even">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2012</td>
+<td align="right">6892876</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2012</td>
+<td align="right">1856764</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2012</td>
+<td align="right">5719855</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2012</td>
+<td align="right">576270</td>
+</tr>
+<tr class="even">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2013</td>
+<td align="right">4830460</td>
+</tr>
+<tr class="odd">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2013</td>
+<td align="right">737045</td>
+</tr>
+<tr class="even">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2013</td>
+<td align="right">6634999</td>
+</tr>
+<tr class="odd">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2013</td>
+<td align="right">2959549</td>
+</tr>
+<tr class="even">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2013</td>
+<td align="right">38280824</td>
+</tr>
+<tr class="odd">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2013</td>
+<td align="right">5270482</td>
+</tr>
+<tr class="even">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2013</td>
+<td align="right">3594915</td>
+</tr>
+<tr class="odd">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2013</td>
+<td align="right">923638</td>
+</tr>
+<tr class="even">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2013</td>
+<td align="right">650431</td>
+</tr>
+<tr class="odd">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2013</td>
+<td align="right">19563166</td>
+</tr>
+<tr class="even">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2013</td>
+<td align="right">9973326</td>
+</tr>
+<tr class="odd">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2013</td>
+<td align="right">1408453</td>
+</tr>
+<tr class="even">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2013</td>
+<td align="right">1611530</td>
+</tr>
+<tr class="odd">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2013</td>
+<td align="right">12898269</td>
+</tr>
+<tr class="even">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2013</td>
+<td align="right">6568367</td>
+</tr>
+<tr class="odd">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2013</td>
+<td align="right">3093078</td>
+</tr>
+<tr class="even">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2013</td>
+<td align="right">2893510</td>
+</tr>
+<tr class="odd">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2013</td>
+<td align="right">4404817</td>
+</tr>
+<tr class="even">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2013</td>
+<td align="right">4624577</td>
+</tr>
+<tr class="odd">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2013</td>
+<td align="right">1328196</td>
+</tr>
+<tr class="even">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2013</td>
+<td align="right">5923704</td>
+</tr>
+<tr class="odd">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2013</td>
+<td align="right">6713944</td>
+</tr>
+<tr class="even">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2013</td>
+<td align="right">9913349</td>
+</tr>
+<tr class="odd">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2013</td>
+<td align="right">5413693</td>
+</tr>
+<tr class="even">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2013</td>
+<td align="right">2988797</td>
+</tr>
+<tr class="odd">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2013</td>
+<td align="right">6040658</td>
+</tr>
+<tr class="even">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2013</td>
+<td align="right">1013564</td>
+</tr>
+<tr class="odd">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2013</td>
+<td align="right">1865414</td>
+</tr>
+<tr class="even">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2013</td>
+<td align="right">2776972</td>
+</tr>
+<tr class="odd">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2013</td>
+<td align="right">1326408</td>
+</tr>
+<tr class="even">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2013</td>
+<td align="right">8858362</td>
+</tr>
+<tr class="odd">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2013</td>
+<td align="right">2092792</td>
+</tr>
+<tr class="even">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2013</td>
+<td align="right">19628043</td>
+</tr>
+<tr class="odd">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2013</td>
+<td align="right">9843599</td>
+</tr>
+<tr class="even">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2013</td>
+<td align="right">721999</td>
+</tr>
+<tr class="odd">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2013</td>
+<td align="right">11576576</td>
+</tr>
+<tr class="even">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2013</td>
+<td align="right">3853205</td>
+</tr>
+<tr class="odd">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2013</td>
+<td align="right">3922908</td>
+</tr>
+<tr class="even">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2013</td>
+<td align="right">12776621</td>
+</tr>
+<tr class="odd">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2013</td>
+<td align="right">1055122</td>
+</tr>
+<tr class="even">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2013</td>
+<td align="right">4764153</td>
+</tr>
+<tr class="odd">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2013</td>
+<td align="right">842270</td>
+</tr>
+<tr class="even">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2013</td>
+<td align="right">6493432</td>
+</tr>
+<tr class="odd">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2013</td>
+<td align="right">26489464</td>
+</tr>
+<tr class="even">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2013</td>
+<td align="right">2897927</td>
+</tr>
+<tr class="odd">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2013</td>
+<td align="right">626212</td>
+</tr>
+<tr class="even">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2013</td>
+<td align="right">8253053</td>
+</tr>
+<tr class="odd">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2013</td>
+<td align="right">6962906</td>
+</tr>
+<tr class="even">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2013</td>
+<td align="right">1853873</td>
+</tr>
+<tr class="odd">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2013</td>
+<td align="right">5736952</td>
+</tr>
+<tr class="even">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2013</td>
+<td align="right">582123</td>
+</tr>
+<tr class="odd">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2014</td>
+<td align="right">4842481</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2014</td>
+<td align="right">736307</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2014</td>
+<td align="right">6733840</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2014</td>
+<td align="right">2967726</td>
+</tr>
+<tr class="odd">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2014</td>
+<td align="right">38625139</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2014</td>
+<td align="right">5351218</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2014</td>
+<td align="right">3594783</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2014</td>
+<td align="right">932596</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2014</td>
+<td align="right">662513</td>
+</tr>
+<tr class="even">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2014</td>
+<td align="right">19860330</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2014</td>
+<td align="right">10069001</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2014</td>
+<td align="right">1414862</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2014</td>
+<td align="right">1631479</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2014</td>
+<td align="right">12888962</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2014</td>
+<td align="right">6593533</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2014</td>
+<td align="right">3109504</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2014</td>
+<td align="right">2900896</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2014</td>
+<td align="right">4414483</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2014</td>
+<td align="right">4644204</td>
+</tr>
+<tr class="even">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2014</td>
+<td align="right">1330760</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2014</td>
+<td align="right">5958165</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2014</td>
+<td align="right">6763652</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2014</td>
+<td align="right">9930589</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2014</td>
+<td align="right">5451522</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2014</td>
+<td align="right">2990623</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2014</td>
+<td align="right">6056293</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2014</td>
+<td align="right">1021891</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2014</td>
+<td align="right">1879522</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2014</td>
+<td align="right">2819012</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2014</td>
+<td align="right">1333223</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2014</td>
+<td align="right">8866780</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2014</td>
+<td align="right">2090342</td>
+</tr>
+<tr class="odd">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2014</td>
+<td align="right">19656330</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2014</td>
+<td align="right">9933944</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2014</td>
+<td align="right">737382</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2014</td>
+<td align="right">11602973</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2014</td>
+<td align="right">3878367</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2014</td>
+<td align="right">3964106</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2014</td>
+<td align="right">12789101</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2014</td>
+<td align="right">1056017</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2014</td>
+<td align="right">4823793</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2014</td>
+<td align="right">849088</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2014</td>
+<td align="right">6540826</td>
+</tr>
+<tr class="even">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2014</td>
+<td align="right">26977142</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2014</td>
+<td align="right">2937399</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2014</td>
+<td align="right">625218</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2014</td>
+<td align="right">8312076</td>
+</tr>
+<tr class="even">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2014</td>
+<td align="right">7052439</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2014</td>
+<td align="right">1849467</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2014</td>
+<td align="right">5751974</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2014</td>
+<td align="right">582548</td>
+</tr>
+<tr class="even">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2015</td>
+<td align="right">4853160</td>
+</tr>
+<tr class="odd">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2015</td>
+<td align="right">737547</td>
+</tr>
+<tr class="even">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2015</td>
+<td align="right">6833596</td>
+</tr>
+<tr class="odd">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2015</td>
+<td align="right">2978407</td>
+</tr>
+<tr class="even">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2015</td>
+<td align="right">38953142</td>
+</tr>
+<tr class="odd">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2015</td>
+<td align="right">5452107</td>
+</tr>
+<tr class="even">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2015</td>
+<td align="right">3587509</td>
+</tr>
+<tr class="odd">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2015</td>
+<td align="right">941413</td>
+</tr>
+<tr class="even">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2015</td>
+<td align="right">675254</td>
+</tr>
+<tr class="odd">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2015</td>
+<td align="right">20224249</td>
+</tr>
+<tr class="even">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2015</td>
+<td align="right">10181111</td>
+</tr>
+<tr class="odd">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2015</td>
+<td align="right">1422484</td>
+</tr>
+<tr class="even">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2015</td>
+<td align="right">1651523</td>
+</tr>
+<tr class="odd">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2015</td>
+<td align="right">12864342</td>
+</tr>
+<tr class="even">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2015</td>
+<td align="right">6608296</td>
+</tr>
+<tr class="odd">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2015</td>
+<td align="right">3121460</td>
+</tr>
+<tr class="even">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2015</td>
+<td align="right">2909502</td>
+</tr>
+<tr class="odd">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2015</td>
+<td align="right">4425999</td>
+</tr>
+<tr class="even">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2015</td>
+<td align="right">4664851</td>
+</tr>
+<tr class="odd">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2015</td>
+<td align="right">1328484</td>
+</tr>
+<tr class="even">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2015</td>
+<td align="right">5986717</td>
+</tr>
+<tr class="odd">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2015</td>
+<td align="right">6795891</td>
+</tr>
+<tr class="even">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2015</td>
+<td align="right">9932573</td>
+</tr>
+<tr class="odd">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2015</td>
+<td align="right">5482503</td>
+</tr>
+<tr class="even">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2015</td>
+<td align="right">2988693</td>
+</tr>
+<tr class="odd">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2015</td>
+<td align="right">6071745</td>
+</tr>
+<tr class="even">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2015</td>
+<td align="right">1030503</td>
+</tr>
+<tr class="odd">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2015</td>
+<td align="right">1891507</td>
+</tr>
+<tr class="even">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2015</td>
+<td align="right">2868666</td>
+</tr>
+<tr class="odd">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2015</td>
+<td align="right">1336294</td>
+</tr>
+<tr class="even">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2015</td>
+<td align="right">8870869</td>
+</tr>
+<tr class="odd">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2015</td>
+<td align="right">2090211</td>
+</tr>
+<tr class="even">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2015</td>
+<td align="right">19661411</td>
+</tr>
+<tr class="odd">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2015</td>
+<td align="right">10033079</td>
+</tr>
+<tr class="even">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2015</td>
+<td align="right">754022</td>
+</tr>
+<tr class="odd">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2015</td>
+<td align="right">11617850</td>
+</tr>
+<tr class="even">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2015</td>
+<td align="right">3909831</td>
+</tr>
+<tr class="odd">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2015</td>
+<td align="right">4016918</td>
+</tr>
+<tr class="even">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2015</td>
+<td align="right">12785759</td>
+</tr>
+<tr class="odd">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2015</td>
+<td align="right">1056173</td>
+</tr>
+<tr class="even">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2015</td>
+<td align="right">4892253</td>
+</tr>
+<tr class="odd">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2015</td>
+<td align="right">853933</td>
+</tr>
+<tr class="even">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2015</td>
+<td align="right">6590808</td>
+</tr>
+<tr class="odd">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2015</td>
+<td align="right">27486814</td>
+</tr>
+<tr class="even">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2015</td>
+<td align="right">2982497</td>
+</tr>
+<tr class="odd">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2015</td>
+<td align="right">625197</td>
+</tr>
+<tr class="even">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2015</td>
+<td align="right">8362907</td>
+</tr>
+<tr class="odd">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2015</td>
+<td align="right">7163543</td>
+</tr>
+<tr class="even">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2015</td>
+<td align="right">1841996</td>
+</tr>
+<tr class="odd">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2015</td>
+<td align="right">5761406</td>
+</tr>
+<tr class="even">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2015</td>
+<td align="right">585668</td>
+</tr>
+<tr class="odd">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2016</td>
+<td align="right">4864745</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2016</td>
+<td align="right">741504</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2016</td>
+<td align="right">6945452</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2016</td>
+<td align="right">2990410</td>
+</tr>
+<tr class="odd">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2016</td>
+<td align="right">39209127</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2016</td>
+<td align="right">5540921</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2016</td>
+<td align="right">3578674</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2016</td>
+<td align="right">949216</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2016</td>
+<td align="right">686575</td>
+</tr>
+<tr class="even">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2016</td>
+<td align="right">20629982</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2016</td>
+<td align="right">10304763</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2016</td>
+<td align="right">1428105</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2016</td>
+<td align="right">1682930</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2016</td>
+<td align="right">12826895</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2016</td>
+<td align="right">6633344</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2016</td>
+<td align="right">3131785</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2016</td>
+<td align="right">2911263</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2016</td>
+<td align="right">4438229</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2016</td>
+<td align="right">4678215</td>
+</tr>
+<tr class="even">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2016</td>
+<td align="right">1331370</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2016</td>
+<td align="right">6004692</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2016</td>
+<td align="right">6826022</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2016</td>
+<td align="right">9951890</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2016</td>
+<td align="right">5523409</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2016</td>
+<td align="right">2988298</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2016</td>
+<td align="right">6087203</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2016</td>
+<td align="right">1040863</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2016</td>
+<td align="right">1905924</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2016</td>
+<td align="right">2919772</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2016</td>
+<td align="right">1342373</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2016</td>
+<td align="right">8874516</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2016</td>
+<td align="right">2092789</td>
+</tr>
+<tr class="odd">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2016</td>
+<td align="right">19641589</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2016</td>
+<td align="right">10156679</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2016</td>
+<td align="right">754353</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2016</td>
+<td align="right">11635003</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2016</td>
+<td align="right">3926769</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2016</td>
+<td align="right">4091404</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2016</td>
+<td align="right">12783538</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2016</td>
+<td align="right">1057063</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2016</td>
+<td align="right">4958235</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2016</td>
+<td align="right">862890</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2016</td>
+<td align="right">6645011</td>
+</tr>
+<tr class="even">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2016</td>
+<td align="right">27937492</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2016</td>
+<td align="right">3042613</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2016</td>
+<td align="right">623644</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2016</td>
+<td align="right">8410946</td>
+</tr>
+<tr class="even">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2016</td>
+<td align="right">7294680</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2016</td>
+<td align="right">1830929</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2016</td>
+<td align="right">5772958</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2016</td>
+<td align="right">584290</td>
+</tr>
+<tr class="even">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2017</td>
+<td align="right">4875120</td>
+</tr>
+<tr class="odd">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2017</td>
+<td align="right">739786</td>
+</tr>
+<tr class="even">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2017</td>
+<td align="right">7048876</td>
+</tr>
+<tr class="odd">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2017</td>
+<td align="right">3002997</td>
+</tr>
+<tr class="even">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2017</td>
+<td align="right">39399349</td>
+</tr>
+<tr class="odd">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2017</td>
+<td align="right">5615902</td>
+</tr>
+<tr class="even">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2017</td>
+<td align="right">3573880</td>
+</tr>
+<tr class="odd">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2017</td>
+<td align="right">957078</td>
+</tr>
+<tr class="even">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2017</td>
+<td align="right">695691</td>
+</tr>
+<tr class="odd">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2017</td>
+<td align="right">20976812</td>
+</tr>
+<tr class="even">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2017</td>
+<td align="right">10413055</td>
+</tr>
+<tr class="odd">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2017</td>
+<td align="right">1424203</td>
+</tr>
+<tr class="even">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2017</td>
+<td align="right">1718904</td>
+</tr>
+<tr class="odd">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2017</td>
+<td align="right">12786196</td>
+</tr>
+<tr class="even">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2017</td>
+<td align="right">6660082</td>
+</tr>
+<tr class="odd">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2017</td>
+<td align="right">3143637</td>
+</tr>
+<tr class="even">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2017</td>
+<td align="right">2910689</td>
+</tr>
+<tr class="odd">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2017</td>
+<td align="right">4453874</td>
+</tr>
+<tr class="even">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2017</td>
+<td align="right">4670818</td>
+</tr>
+<tr class="odd">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2017</td>
+<td align="right">1335063</td>
+</tr>
+<tr class="even">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2017</td>
+<td align="right">6024891</td>
+</tr>
+<tr class="odd">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2017</td>
+<td align="right">6863246</td>
+</tr>
+<tr class="even">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2017</td>
+<td align="right">9976447</td>
+</tr>
+<tr class="odd">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2017</td>
+<td align="right">5568155</td>
+</tr>
+<tr class="even">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2017</td>
+<td align="right">2989663</td>
+</tr>
+<tr class="odd">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2017</td>
+<td align="right">6108612</td>
+</tr>
+<tr class="even">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2017</td>
+<td align="right">1053090</td>
+</tr>
+<tr class="odd">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2017</td>
+<td align="right">1917575</td>
+</tr>
+<tr class="even">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2017</td>
+<td align="right">2972405</td>
+</tr>
+<tr class="odd">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2017</td>
+<td align="right">1349767</td>
+</tr>
+<tr class="even">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2017</td>
+<td align="right">8888543</td>
+</tr>
+<tr class="odd">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2017</td>
+<td align="right">2093395</td>
+</tr>
+<tr class="even">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2017</td>
+<td align="right">19590719</td>
+</tr>
+<tr class="odd">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2017</td>
+<td align="right">10270800</td>
+</tr>
+<tr class="even">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2017</td>
+<td align="right">755176</td>
+</tr>
+<tr class="odd">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2017</td>
+<td align="right">11664129</td>
+</tr>
+<tr class="even">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2017</td>
+<td align="right">3932640</td>
+</tr>
+<tr class="odd">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2017</td>
+<td align="right">4146592</td>
+</tr>
+<tr class="even">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2017</td>
+<td align="right">12790447</td>
+</tr>
+<tr class="odd">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2017</td>
+<td align="right">1056486</td>
+</tr>
+<tr class="even">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2017</td>
+<td align="right">5021219</td>
+</tr>
+<tr class="odd">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2017</td>
+<td align="right">873286</td>
+</tr>
+<tr class="even">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2017</td>
+<td align="right">6708794</td>
+</tr>
+<tr class="odd">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2017</td>
+<td align="right">28322717</td>
+</tr>
+<tr class="even">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2017</td>
+<td align="right">3103118</td>
+</tr>
+<tr class="odd">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2017</td>
+<td align="right">624525</td>
+</tr>
+<tr class="even">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2017</td>
+<td align="right">8465207</td>
+</tr>
+<tr class="odd">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2017</td>
+<td align="right">7425432</td>
+</tr>
+<tr class="even">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2017</td>
+<td align="right">1817048</td>
+</tr>
+<tr class="odd">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2017</td>
+<td align="right">5792051</td>
+</tr>
+<tr class="even">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2017</td>
+<td align="right">578934</td>
+</tr>
+<tr class="odd">
+<td align="left">Alabama</td>
+<td align="left">AL</td>
+<td align="left">2018</td>
+<td align="right">4887871</td>
+</tr>
+<tr class="even">
+<td align="left">Alaska</td>
+<td align="left">AK</td>
+<td align="left">2018</td>
+<td align="right">737438</td>
+</tr>
+<tr class="odd">
+<td align="left">Arizona</td>
+<td align="left">AZ</td>
+<td align="left">2018</td>
+<td align="right">7171646</td>
+</tr>
+<tr class="even">
+<td align="left">Arkansas</td>
+<td align="left">AR</td>
+<td align="left">2018</td>
+<td align="right">3013825</td>
+</tr>
+<tr class="odd">
+<td align="left">California</td>
+<td align="left">CA</td>
+<td align="left">2018</td>
+<td align="right">39557045</td>
+</tr>
+<tr class="even">
+<td align="left">Colorado</td>
+<td align="left">CO</td>
+<td align="left">2018</td>
+<td align="right">5695564</td>
+</tr>
+<tr class="odd">
+<td align="left">Connecticut</td>
+<td align="left">CT</td>
+<td align="left">2018</td>
+<td align="right">3572665</td>
+</tr>
+<tr class="even">
+<td align="left">Delaware</td>
+<td align="left">DE</td>
+<td align="left">2018</td>
+<td align="right">967171</td>
+</tr>
+<tr class="odd">
+<td align="left">District of Columbia</td>
+<td align="left">DC</td>
+<td align="left">2018</td>
+<td align="right">702455</td>
+</tr>
+<tr class="even">
+<td align="left">Florida</td>
+<td align="left">FL</td>
+<td align="left">2018</td>
+<td align="right">21299325</td>
+</tr>
+<tr class="odd">
+<td align="left">Georgia</td>
+<td align="left">GA</td>
+<td align="left">2018</td>
+<td align="right">10519475</td>
+</tr>
+<tr class="even">
+<td align="left">Hawaii</td>
+<td align="left">HI</td>
+<td align="left">2018</td>
+<td align="right">1420491</td>
+</tr>
+<tr class="odd">
+<td align="left">Idaho</td>
+<td align="left">ID</td>
+<td align="left">2018</td>
+<td align="right">1754208</td>
+</tr>
+<tr class="even">
+<td align="left">Illinois</td>
+<td align="left">IL</td>
+<td align="left">2018</td>
+<td align="right">12741080</td>
+</tr>
+<tr class="odd">
+<td align="left">Indiana</td>
+<td align="left">IN</td>
+<td align="left">2018</td>
+<td align="right">6691878</td>
+</tr>
+<tr class="even">
+<td align="left">Iowa</td>
+<td align="left">IA</td>
+<td align="left">2018</td>
+<td align="right">3156145</td>
+</tr>
+<tr class="odd">
+<td align="left">Kansas</td>
+<td align="left">KS</td>
+<td align="left">2018</td>
+<td align="right">2911505</td>
+</tr>
+<tr class="even">
+<td align="left">Kentucky</td>
+<td align="left">KY</td>
+<td align="left">2018</td>
+<td align="right">4468402</td>
+</tr>
+<tr class="odd">
+<td align="left">Louisiana</td>
+<td align="left">LA</td>
+<td align="left">2018</td>
+<td align="right">4659978</td>
+</tr>
+<tr class="even">
+<td align="left">Maine</td>
+<td align="left">ME</td>
+<td align="left">2018</td>
+<td align="right">1338404</td>
+</tr>
+<tr class="odd">
+<td align="left">Maryland</td>
+<td align="left">MD</td>
+<td align="left">2018</td>
+<td align="right">6042718</td>
+</tr>
+<tr class="even">
+<td align="left">Massachusetts</td>
+<td align="left">MA</td>
+<td align="left">2018</td>
+<td align="right">6902149</td>
+</tr>
+<tr class="odd">
+<td align="left">Michigan</td>
+<td align="left">MI</td>
+<td align="left">2018</td>
+<td align="right">9995915</td>
+</tr>
+<tr class="even">
+<td align="left">Minnesota</td>
+<td align="left">MN</td>
+<td align="left">2018</td>
+<td align="right">5611179</td>
+</tr>
+<tr class="odd">
+<td align="left">Mississippi</td>
+<td align="left">MS</td>
+<td align="left">2018</td>
+<td align="right">2986530</td>
+</tr>
+<tr class="even">
+<td align="left">Missouri</td>
+<td align="left">MO</td>
+<td align="left">2018</td>
+<td align="right">6126452</td>
+</tr>
+<tr class="odd">
+<td align="left">Montana</td>
+<td align="left">MT</td>
+<td align="left">2018</td>
+<td align="right">1062305</td>
+</tr>
+<tr class="even">
+<td align="left">Nebraska</td>
+<td align="left">NE</td>
+<td align="left">2018</td>
+<td align="right">1929268</td>
+</tr>
+<tr class="odd">
+<td align="left">Nevada</td>
+<td align="left">NV</td>
+<td align="left">2018</td>
+<td align="right">3034392</td>
+</tr>
+<tr class="even">
+<td align="left">New Hampshire</td>
+<td align="left">NH</td>
+<td align="left">2018</td>
+<td align="right">1356458</td>
+</tr>
+<tr class="odd">
+<td align="left">New Jersey</td>
+<td align="left">NJ</td>
+<td align="left">2018</td>
+<td align="right">8908520</td>
+</tr>
+<tr class="even">
+<td align="left">New Mexico</td>
+<td align="left">NM</td>
+<td align="left">2018</td>
+<td align="right">2095428</td>
+</tr>
+<tr class="odd">
+<td align="left">New York</td>
+<td align="left">NY</td>
+<td align="left">2018</td>
+<td align="right">19542209</td>
+</tr>
+<tr class="even">
+<td align="left">North Carolina</td>
+<td align="left">NC</td>
+<td align="left">2018</td>
+<td align="right">10383620</td>
+</tr>
+<tr class="odd">
+<td align="left">North Dakota</td>
+<td align="left">ND</td>
+<td align="left">2018</td>
+<td align="right">760077</td>
+</tr>
+<tr class="even">
+<td align="left">Ohio</td>
+<td align="left">OH</td>
+<td align="left">2018</td>
+<td align="right">11689442</td>
+</tr>
+<tr class="odd">
+<td align="left">Oklahoma</td>
+<td align="left">OK</td>
+<td align="left">2018</td>
+<td align="right">3943079</td>
+</tr>
+<tr class="even">
+<td align="left">Oregon</td>
+<td align="left">OR</td>
+<td align="left">2018</td>
+<td align="right">4190713</td>
+</tr>
+<tr class="odd">
+<td align="left">Pennsylvania</td>
+<td align="left">PA</td>
+<td align="left">2018</td>
+<td align="right">12807060</td>
+</tr>
+<tr class="even">
+<td align="left">Rhode Island</td>
+<td align="left">RI</td>
+<td align="left">2018</td>
+<td align="right">1057315</td>
+</tr>
+<tr class="odd">
+<td align="left">South Carolina</td>
+<td align="left">SC</td>
+<td align="left">2018</td>
+<td align="right">5084127</td>
+</tr>
+<tr class="even">
+<td align="left">South Dakota</td>
+<td align="left">SD</td>
+<td align="left">2018</td>
+<td align="right">882235</td>
+</tr>
+<tr class="odd">
+<td align="left">Tennessee</td>
+<td align="left">TN</td>
+<td align="left">2018</td>
+<td align="right">6770010</td>
+</tr>
+<tr class="even">
+<td align="left">Texas</td>
+<td align="left">TX</td>
+<td align="left">2018</td>
+<td align="right">28701845</td>
+</tr>
+<tr class="odd">
+<td align="left">Utah</td>
+<td align="left">UT</td>
+<td align="left">2018</td>
+<td align="right">3161105</td>
+</tr>
+<tr class="even">
+<td align="left">Vermont</td>
+<td align="left">VT</td>
+<td align="left">2018</td>
+<td align="right">626299</td>
+</tr>
+<tr class="odd">
+<td align="left">Virginia</td>
+<td align="left">VA</td>
+<td align="left">2018</td>
+<td align="right">8517685</td>
+</tr>
+<tr class="even">
+<td align="left">Washington</td>
+<td align="left">WA</td>
+<td align="left">2018</td>
+<td align="right">7535591</td>
+</tr>
+<tr class="odd">
+<td align="left">West Virginia</td>
+<td align="left">WV</td>
+<td align="left">2018</td>
+<td align="right">1805832</td>
+</tr>
+<tr class="even">
+<td align="left">Wisconsin</td>
+<td align="left">WI</td>
+<td align="left">2018</td>
+<td align="right">5813568</td>
+</tr>
+<tr class="odd">
+<td align="left">Wyoming</td>
+<td align="left">WY</td>
+<td align="left">2018</td>
+<td align="right">577737</td>
+</tr>
+</tbody>
+</table>
+
+</div>
+            </section>
+
+          </div>
+        </div>
+      </div>
+<a href="punto-2.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="punto-4.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+    </div>
+  </div>
+<script src="libs/gitbook-2.6.7/js/app.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/clipboard.min.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-search.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-sharing.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-fontsettings.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-bookdown.js"></script>
+<script src="libs/gitbook-2.6.7/js/jquery.highlight.js"></script>
+<script src="libs/gitbook-2.6.7/js/plugin-clipboard.js"></script>
+<script>
+gitbook.require(["gitbook"], function(gitbook) {
+gitbook.start({
+  "sharing": {
+    "github": false,
+    "facebook": true,
+    "twitter": true,
+    "linkedin": false,
+    "weibo": false,
+    "instapaper": false,
+    "vk": false,
+    "whatsapp": false,
+    "all": ["facebook", "twitter", "linkedin", "weibo", "instapaper"]
+  },
+  "fontsettings": {
+    "theme": "white",
+    "family": "sans",
+    "size": 2
+  },
+  "edit": {
+    "link": "https://github.com/rstudio/bookdown-demo/edit/master/03-method.Rmd",
+    "text": "Edit"
+  },
+  "history": {
+    "link": null,
+    "text": null
+  },
+  "view": {
+    "link": null,
+    "text": null
+  },
+  "download": ["tarea2.pdf", "tarea2.epub"],
+  "search": {
+    "engine": "fuse",
+    "options": null
+  },
+  "toc": {
+    "collapse": "subsection"
+  }
+});
+});
+</script>
+
+</body>
+
+</html>

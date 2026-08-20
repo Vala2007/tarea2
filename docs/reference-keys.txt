@@ -1,0 +1,17 @@
+fig:nice-fig
+tab:nice-tab
+intro
+literature
+methods
+math-example
+applications
+example-one
+example-two
+final-words
+prerequisites
+punto-1
+punto-2
+punto-3
+punto-4
+librerías
+tab:unnamed-chunk-4
